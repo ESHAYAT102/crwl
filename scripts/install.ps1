@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$RepoUrl = "https://github.com/ESHAYAT102/crwl.git"
+$RepoUrl = "https://gitlab.local/eshayat/crwl.git"
 $BinaryName = "crwl.exe"
 $InstallDir = Join-Path $HOME ".local\bin"
 $CloneDir = $null
