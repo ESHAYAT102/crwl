@@ -1,4 +1,4 @@
-module gitlab.local/eshayat/crwl
+module gitlab.eshayat.com/eshayat/crwl
 
 go 1.22
 

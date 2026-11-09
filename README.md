@@ -19,7 +19,7 @@ content, making it suitable for React, Vue, and other single-page applications.
 Linux and macOS:
 
 ```sh
-curl -fsSL https://gitlab.local/eshayat/crwl/-/raw/main/scripts/install.sh | sh
+curl -fsSL https://gitlab.eshayat.com/eshayat/crwl/-/raw/main/scripts/install.sh | sh
 ```
 
 Windows PowerShell:
@@ -73,7 +73,7 @@ deduplicated and sorted alphabetically.
 Linux and macOS:
 
 ```sh
-curl -fsSL https://gitlab.local/eshayat/crwl/-/raw/main/scripts/uninstall.sh | sh
+curl -fsSL https://gitlab.eshayat.com/eshayat/crwl/-/raw/main/scripts/uninstall.sh | sh
 ```
 
 Windows PowerShell:
