@@ -19,13 +19,13 @@ content, making it suitable for React, Vue, and other single-page applications.
 Linux and macOS:
 
 ```sh
-curl -fsSL https://gitlab.eshayat.com/eshayat/crwl/-/raw/main/scripts/install.sh | sh
+curl -fsSL https://get.eshayat.com/crwl/scripts/install.sh | sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/ESHAYAT102/crwl/main/scripts/install.ps1 | iex
+irm https://get.eshayat.com/crwl/scripts/install.ps1 | iex
 ```
 
 The binary is installed to `~/.local/bin/crwl` on Linux and macOS, or
@@ -73,19 +73,19 @@ deduplicated and sorted alphabetically.
 Linux and macOS:
 
 ```sh
-curl -fsSL https://gitlab.eshayat.com/eshayat/crwl/-/raw/main/scripts/uninstall.sh | sh
+curl -fsSL https://get.eshayat.com/crwl/scripts/uninstall.sh | sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/ESHAYAT102/crwl/main/scripts/uninstall.ps1 | iex
+irm https://get.eshayat.com/crwl/scripts/uninstall.ps1 | iex
 ```
 
 ## Build From Source
 
 ```sh
-git clone https://github.com/ESHAYAT102/crwl.git
+git clone https://get.eshayat.com/crwl.git
 cd crwl
 go build -o crwl .
 ./crwl -u example.com

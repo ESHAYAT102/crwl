@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
-repo_url="https://gitlab.eshayat.com/eshayat/crwl.git"
+repo_url="https://get.eshayat.com/crwl.git"
 binary_name="crwl"
 install_dir="${XDG_BIN_HOME:-${HOME}/.local/bin}"
 clone_dir=""
