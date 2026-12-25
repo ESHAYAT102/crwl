@@ -8,6 +8,14 @@ and fuzzing workflows.
 Unlike a simple HTTP scraper, `crwl` executes page JavaScript before collecting
 content, making it suitable for React, Vue, and other single-page applications.
 
+## Before you start
+
+- Only crawl websites you own or have explicit permission to test. Respect site
+  terms, access controls, rate limits, and applicable laws.
+- A page can contain names, email addresses, or other personal details, and
+  those words end up in the output file. Review it before sharing it, keep it out
+  of Git, and delete it when the work is finished.
+
 ## Requirements
 
 - Go 1.22 or newer for building from source
@@ -96,8 +104,3 @@ Run the test suite with:
 ```sh
 go test ./...
 ```
-
-## Responsible Use
-
-Only crawl websites you own or have explicit permission to test. Respect site
-terms, access controls, rate limits, and applicable laws.
